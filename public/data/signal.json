@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T06:40:09.152Z",
-  "cutoff": "2026-09-14T00:00:00.000Z",
+  "generatedAt": "2026-12-16T04:19:55.649Z",
+  "cutoff": "2026-09-15T00:00:00.000Z",
   "source": {
     "type": "youtube-transcript-ingest",
     "registry": "data/channels.json",
@@ -394,7 +394,7 @@
     }
   ],
   "daily": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "tldr": [
       "IndyDevDan published \"Engineers... Don't Get EXPLOITED: My Post Quantum Cryptography Guide\".",
       "AI News & Strategy Daily | Nate B Jones published \"Don't be an AI meat proxy 🤖 #ai #coding #tech\".",
@@ -550,27 +550,27 @@
       {
         "id": "ai-tools",
         "label": "AI Tools",
-        "count": 289
+        "count": 286
       },
       {
         "id": "operator",
         "label": "Operator Edge",
-        "count": 285
+        "count": 281
       },
       {
         "id": "macro",
         "label": "Macro",
-        "count": 290
+        "count": 287
       },
       {
         "id": "crypto",
         "label": "Crypto",
-        "count": 487
+        "count": 483
       },
       {
         "id": "investing",
         "label": "Investing",
-        "count": 548
+        "count": 544
       },
       {
         "id": "space",
@@ -582,18 +582,22 @@
       "lookbackDays": 92,
       "scanLimit": 30,
       "activeChannelCount": 16,
-      "processedVideoCount": 756,
-      "recentVideoCount": 56,
+      "processedVideoCount": 749,
+      "recentVideoCount": 45,
       "warnings": [
-        "IndyDevDan: YouTube bot/auth challenge during metadata fetch (1 item; example rOdwPZjrRAQ)",
-        "AI News & Strategy Daily | Nate B Jones: YouTube bot/auth challenge during metadata fetch (1 item; example yFzWBOODNLk)",
-        "Fireship: YouTube bot/auth challenge during metadata fetch (1 item; example kQf7sUyjQ_o)",
-        "Limitless Podcast: YouTube bot/auth challenge during metadata fetch (1 item; example NDA1X5mAUA0)",
-        "Benjamin Cowen: YouTube bot/auth challenge during metadata fetch (6 items; example L9k8o2hECjw)",
-        "Real Vision: YouTube bot/auth challenge during metadata fetch (1 item; example p1fFXlVzXOs)",
-        "Lyn Alden Media: YouTube bot/auth challenge during metadata fetch (1 item; example jk_HWmmwiAs)",
-        "Coin Bureau: YouTube bot/auth challenge during metadata fetch (1 item; example Kp9YYyu4leQ)",
-        "Bankless: YouTube bot/auth challenge during metadata fetch (1 item; example nCB_ANxynBo)"
+        "IndyDevDan: 503 Service Unavailable",
+        "AI News & Strategy Daily | Nate B Jones: 503 Service Unavailable",
+        "AI Explained: 503 Service Unavailable",
+        "Limitless Podcast: 503 Service Unavailable",
+        "Benjamin Cowen: 503 Service Unavailable",
+        "Real Vision: 503 Service Unavailable",
+        "Lyn Alden Media: 503 Service Unavailable",
+        "Patrick Boyle: 503 Service Unavailable",
+        "Coin Bureau: 503 Service Unavailable",
+        "The DeFi Report: 503 Service Unavailable",
+        "Bankless: 503 Service Unavailable",
+        "Forward Guidance: 503 Service Unavailable",
+        "Everyday Astronaut: 503 Service Unavailable"
       ]
     },
     "synthesis": [
@@ -28005,298 +28009,25 @@
         "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
         "careerSignal": "Low direct career relevance."
       }
-    },
-    {
-      "id": "9weiIHy9T_0",
-      "title": "Agentic Engineering Benchmarks: How I RANK Astra, Fable 5.1, and Open-Weights",
-      "url": "https://www.youtube.com/watch?v=9weiIHy9T_0",
-      "publishedAt": "2026-09-14T00:00:00.000Z",
-      "publishedDate": "2026-09-14",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/9weiIHy9T_0/hqdefault.jpg",
-      "channelId": "indydevdan",
-      "channelName": "IndyDevDan",
-      "channelHandle": "@IndyDevDan",
-      "sourceChannelId": "UC_x36zCEGilGpB1m-V4gmjg",
-      "topics": [
-        "ai-tools",
-        "operator"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "IndyDevDan published \"Agentic Engineering Benchmarks: How I RANK Astra, Fable 5.1, and Open-Weights\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Low direct portfolio relevance.",
-        "careerSignal": "Potential workflow or career-relevance signal; review for tools/process changes."
-      }
-    },
-    {
-      "id": "XIt87tJHm-g",
-      "title": "Sam Altman and Apple's New CEO are Fighting Over One Thing. It's Not What You Think.",
-      "url": "https://www.youtube.com/watch?v=XIt87tJHm-g",
-      "publishedAt": "2026-09-14T00:00:00.000Z",
-      "publishedDate": "2026-09-14",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/XIt87tJHm-g/hqdefault.jpg",
-      "channelId": "nate-b-jones",
-      "channelName": "AI News & Strategy Daily | Nate B Jones",
-      "channelHandle": "@NateBJones",
-      "sourceChannelId": "UC0C-17n9iuUQPylguM1d-lQ",
-      "topics": [
-        "ai-tools",
-        "operator"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "AI News & Strategy Daily | Nate B Jones published \"Sam Altman and Apple's New CEO are Fighting Over One Thing. It's Not What You Think.\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Low direct portfolio relevance.",
-        "careerSignal": "Potential workflow or career-relevance signal; review for tools/process changes."
-      }
-    },
-    {
-      "id": "sQHlGfz7A24",
-      "title": "DXY to Move Higher?",
-      "url": "https://www.youtube.com/watch?v=sQHlGfz7A24",
-      "publishedAt": "2026-09-14T00:00:00.000Z",
-      "publishedDate": "2026-09-14",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/sQHlGfz7A24/hqdefault.jpg",
-      "channelId": "benjamin-cowen",
-      "channelName": "Benjamin Cowen",
-      "channelHandle": "@benjaminjcowen",
-      "sourceChannelId": "UCRvqjQPSeaWn-uEx-w0XOIg",
-      "topics": [
-        "crypto",
-        "macro",
-        "investing"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "Benjamin Cowen published \"DXY to Move Higher?\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
-        "careerSignal": "Low direct career relevance."
-      }
-    },
-    {
-      "id": "G1GILJpOY00",
-      "title": "Why Crypto’s Options Market Might Finally Take Off",
-      "url": "https://www.youtube.com/watch?v=G1GILJpOY00",
-      "publishedAt": "2026-09-14T00:00:00.000Z",
-      "publishedDate": "2026-09-14",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/G1GILJpOY00/hqdefault.jpg",
-      "channelId": "bankless",
-      "channelName": "Bankless",
-      "channelHandle": "@Bankless",
-      "sourceChannelId": "UCAl9Ld79qaZxp9JzEOwd3aA",
-      "topics": [
-        "crypto",
-        "investing",
-        "operator"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "Bankless published \"Why Crypto’s Options Market Might Finally Take Off\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
-        "careerSignal": "Potential workflow or career-relevance signal; review for tools/process changes."
-      }
-    },
-    {
-      "id": "duv4A1gDZOY",
-      "title": "Intelligence is Everywhere: Why the AI 'Race' is Already Over",
-      "url": "https://www.youtube.com/watch?v=duv4A1gDZOY",
-      "publishedAt": "2026-09-14T00:00:00.000Z",
-      "publishedDate": "2026-09-14",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/duv4A1gDZOY/hqdefault.jpg",
-      "channelId": "nate-b-jones",
-      "channelName": "AI News & Strategy Daily | Nate B Jones",
-      "channelHandle": "@NateBJones",
-      "sourceChannelId": "UC0C-17n9iuUQPylguM1d-lQ",
-      "topics": [
-        "ai-tools",
-        "operator"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "AI News & Strategy Daily | Nate B Jones published \"Intelligence is Everywhere: Why the AI 'Race' is Already Over\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Low direct portfolio relevance.",
-        "careerSignal": "Potential workflow or career-relevance signal; review for tools/process changes."
-      }
-    },
-    {
-      "id": "GmbePX57-ug",
-      "title": "Gold Is Already Sniffing Out This Weakness",
-      "url": "https://www.youtube.com/shorts/GmbePX57-ug",
-      "publishedAt": "2026-09-14T00:00:00.000Z",
-      "publishedDate": "2026-09-14",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/GmbePX57-ug/hqdefault.jpg",
-      "channelId": "benjamin-cowen",
-      "channelName": "Benjamin Cowen",
-      "channelHandle": "@benjaminjcowen",
-      "sourceChannelId": "UCRvqjQPSeaWn-uEx-w0XOIg",
-      "topics": [
-        "crypto",
-        "macro",
-        "investing"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "Benjamin Cowen published \"Gold Is Already Sniffing Out This Weakness\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
-        "careerSignal": "Low direct career relevance."
-      }
-    },
-    {
-      "id": "uXZMr1AZ3pE",
-      "title": "The Market Could Be Underestimating the Fed Again!",
-      "url": "https://www.youtube.com/shorts/uXZMr1AZ3pE",
-      "publishedAt": "2026-09-14T00:00:00.000Z",
-      "publishedDate": "2026-09-14",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/uXZMr1AZ3pE/hqdefault.jpg",
-      "channelId": "real-vision",
-      "channelName": "Real Vision",
-      "channelHandle": "@RealVisionFinance",
-      "sourceChannelId": "UCGXWKlq1Oxr3ddEtmKhAkPg",
-      "topics": [
-        "macro",
-        "crypto",
-        "investing"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "Real Vision published \"The Market Could Be Underestimating the Fed Again!\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
-        "careerSignal": "Low direct career relevance."
-      }
     }
   ],
   "coverage": {
     "warnings": [
-      "IndyDevDan: YouTube bot/auth challenge during metadata fetch (1 item; example rOdwPZjrRAQ)",
-      "AI News & Strategy Daily | Nate B Jones: YouTube bot/auth challenge during metadata fetch (1 item; example yFzWBOODNLk)",
-      "Fireship: YouTube bot/auth challenge during metadata fetch (1 item; example kQf7sUyjQ_o)",
-      "Limitless Podcast: YouTube bot/auth challenge during metadata fetch (1 item; example NDA1X5mAUA0)",
-      "Benjamin Cowen: YouTube bot/auth challenge during metadata fetch (6 items; example L9k8o2hECjw)",
-      "Real Vision: YouTube bot/auth challenge during metadata fetch (1 item; example p1fFXlVzXOs)",
-      "Lyn Alden Media: YouTube bot/auth challenge during metadata fetch (1 item; example jk_HWmmwiAs)",
-      "Coin Bureau: YouTube bot/auth challenge during metadata fetch (1 item; example Kp9YYyu4leQ)",
-      "Bankless: YouTube bot/auth challenge during metadata fetch (1 item; example nCB_ANxynBo)"
+      "IndyDevDan: 503 Service Unavailable",
+      "AI News & Strategy Daily | Nate B Jones: 503 Service Unavailable",
+      "AI Explained: 503 Service Unavailable",
+      "Limitless Podcast: 503 Service Unavailable",
+      "Benjamin Cowen: 503 Service Unavailable",
+      "Real Vision: 503 Service Unavailable",
+      "Lyn Alden Media: 503 Service Unavailable",
+      "Patrick Boyle: 503 Service Unavailable",
+      "Coin Bureau: 503 Service Unavailable",
+      "The DeFi Report: 503 Service Unavailable",
+      "Bankless: 503 Service Unavailable",
+      "Forward Guidance: 503 Service Unavailable",
+      "Everyday Astronaut: 503 Service Unavailable"
     ],
     "channels": [
-      {
-        "id": "indydevdan",
-        "found": 15,
-        "accepted": 8,
-        "reachedOlder": false,
-        "discovery": "rss"
-      },
-      {
-        "id": "nate-b-jones",
-        "found": 15,
-        "accepted": 8,
-        "reachedOlder": false,
-        "discovery": "rss"
-      },
-      {
-        "id": "ai-explained",
-        "found": 15,
-        "accepted": 8,
-        "reachedOlder": false,
-        "discovery": "rss"
-      },
       {
         "id": "burke-holland",
         "found": 15,
@@ -28312,77 +28043,7 @@
         "discovery": "rss"
       },
       {
-        "id": "limitless-podcast",
-        "found": 15,
-        "accepted": 8,
-        "reachedOlder": false,
-        "discovery": "rss"
-      },
-      {
-        "id": "benjamin-cowen",
-        "found": 15,
-        "accepted": 8,
-        "reachedOlder": false,
-        "discovery": "rss"
-      },
-      {
-        "id": "real-vision",
-        "found": 15,
-        "accepted": 8,
-        "reachedOlder": false,
-        "discovery": "rss"
-      },
-      {
-        "id": "lyn-alden",
-        "found": 1,
-        "accepted": 0,
-        "reachedOlder": true,
-        "discovery": "rss"
-      },
-      {
-        "id": "patrick-boyle",
-        "found": 15,
-        "accepted": 8,
-        "reachedOlder": false,
-        "discovery": "rss"
-      },
-      {
-        "id": "coin-bureau",
-        "found": 15,
-        "accepted": 8,
-        "reachedOlder": false,
-        "discovery": "rss"
-      },
-      {
-        "id": "the-defi-report",
-        "found": 15,
-        "accepted": 8,
-        "reachedOlder": false,
-        "discovery": "rss"
-      },
-      {
-        "id": "bankless",
-        "found": 15,
-        "accepted": 8,
-        "reachedOlder": false,
-        "discovery": "rss"
-      },
-      {
-        "id": "forward-guidance",
-        "found": 15,
-        "accepted": 8,
-        "reachedOlder": false,
-        "discovery": "rss"
-      },
-      {
         "id": "marcus-house",
-        "found": 15,
-        "accepted": 8,
-        "reachedOlder": false,
-        "discovery": "rss"
-      },
-      {
-        "id": "everyday-astronaut",
         "found": 15,
         "accepted": 8,
         "reachedOlder": false,
@@ -28391,7 +28052,7 @@
     ]
   },
   "synthesis": {
-    "generatedAt": "2026-12-15T06:41:11.316Z",
+    "generatedAt": "2026-12-16T04:19:59.523Z",
     "executiveBrief": [
       "Agentic workflow skill remains the strongest recurring career signal.",
       "AI infrastructure and energy/memory constraints are the bridge between AI relevance and investment theses.",
