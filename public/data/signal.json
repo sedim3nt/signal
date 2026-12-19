@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T15:46:57.447Z",
-  "cutoff": "2026-09-17T00:00:00.000Z",
+  "generatedAt": "2026-12-19T14:59:54.984Z",
+  "cutoff": "2026-09-18T00:00:00.000Z",
   "source": {
     "type": "youtube-transcript-ingest",
     "registry": "data/channels.json",
@@ -394,66 +394,94 @@
     }
   ],
   "daily": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "tldr": [
-      "AI News & Strategy Daily | Nate B Jones published \"You Can Show GPT-6.3 Astra What You Want Instead Of Typing It\".",
-      "Limitless Podcast published \"AI Just Solved Robotics.\".",
-      "Benjamin Cowen published \"Mark Yusko: The Three M’s of Macro: Money, Markets & Mayhem - ITC Conference 2026\".",
-      "Benjamin Cowen published \"James Check: Rethinking Bear Markets - ITC Conference 2026\"."
+      "Benjamin Cowen published \"Michael Saylor: Closing Keynote - ITC Conference 2026\".",
+      "Real Vision published \"Jacob Shapiro: The Biggest Geopolitical Risk of 2027 w/ Mikkel Rosenvold | The Geopolitical Edge\".",
+      "Coin Bureau published \"Wall Street is KILLING Crypto's Biggest Advantage\".",
+      "The DeFi Report published \"Bitcoin ETFs arrived 14 months after FTX\"."
     ],
     "mostImportant": [
       {
-        "videoId": "twty0G3RHGc",
-        "title": "You Can Show GPT-6.3 Astra What You Want Instead Of Typing It",
-        "channelName": "AI News & Strategy Daily | Nate B Jones",
-        "score": 62,
-        "reason": "Treat this as a source worth reviewing before acting; no model summary was available."
-      },
-      {
-        "videoId": "IrGmvFWh3MU",
-        "title": "AI Just Solved Robotics.",
-        "channelName": "Limitless Podcast",
-        "score": 62,
-        "reason": "Treat this as a source worth reviewing before acting; no model summary was available."
-      },
-      {
-        "videoId": "zihquczEXAY",
-        "title": "Mark Yusko: The Three M’s of Macro: Money, Markets & Mayhem - ITC Conference 2026",
+        "videoId": "aILbj3WupEo",
+        "title": "Michael Saylor: Closing Keynote - ITC Conference 2026",
         "channelName": "Benjamin Cowen",
         "score": 62,
         "reason": "Treat this as a source worth reviewing before acting; no model summary was available."
       },
       {
-        "videoId": "z2m14KL9KEk",
-        "title": "James Check: Rethinking Bear Markets - ITC Conference 2026",
-        "channelName": "Benjamin Cowen",
+        "videoId": "frAorOPHc9k",
+        "title": "Jacob Shapiro: The Biggest Geopolitical Risk of 2027 w/ Mikkel Rosenvold | The Geopolitical Edge",
+        "channelName": "Real Vision",
         "score": 62,
         "reason": "Treat this as a source worth reviewing before acting; no model summary was available."
       },
       {
-        "videoId": "brNa05mRJnM",
-        "title": "Why is Bitcoin falling toward $44,000?",
+        "videoId": "i2dYqbJi2-g",
+        "title": "Wall Street is KILLING Crypto's Biggest Advantage",
         "channelName": "Coin Bureau",
         "score": 62,
         "reason": "Treat this as a source worth reviewing before acting; no model summary was available."
       },
       {
-        "videoId": "4mVjytW6HHs",
-        "title": "Bitcoin's $40K to $47K air pocket just filled in",
+        "videoId": "T28GAh9k2Wg",
+        "title": "Bitcoin ETFs arrived 14 months after FTX",
         "channelName": "The DeFi Report",
         "score": 62,
         "reason": "Treat this as a source worth reviewing before acting; no model summary was available."
       },
       {
-        "videoId": "nJi4D35lAtM",
-        "title": "Even Bitcoin Believers Are Losing Faith",
-        "channelName": "Bankless",
+        "videoId": "qg1FpKYTYtU",
+        "title": "SpaceX Has Changed the Plan for Starship Flight 16!",
+        "channelName": "Marcus House",
+        "score": 62,
+        "reason": "Treat this as a source worth reviewing before acting; no model summary was available."
+      },
+      {
+        "videoId": "Atc9VPrTp7Q",
+        "title": "[4K] Watch Starship Flight 16's Starship Catch!!!",
+        "channelName": "Everyday Astronaut",
+        "score": 62,
+        "reason": "Treat this as a source worth reviewing before acting; no model summary was available."
+      },
+      {
+        "videoId": "4JHyMzjx-o4",
+        "title": "[4K] Watch Starship Flight 16 Launch and Booster Catch(?)",
+        "channelName": "Everyday Astronaut",
         "score": 62,
         "reason": "Treat this as a source worth reviewing before acting; no model summary was available."
       }
     ],
     "watchItems": [
       {
+        "videoId": "aILbj3WupEo",
+        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
+      },
+      {
+        "videoId": "frAorOPHc9k",
+        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
+      },
+      {
+        "videoId": "i2dYqbJi2-g",
+        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
+      },
+      {
+        "videoId": "T28GAh9k2Wg",
+        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
+      },
+      {
+        "videoId": "qg1FpKYTYtU",
+        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
+      },
+      {
+        "videoId": "Atc9VPrTp7Q",
+        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
+      },
+      {
+        "videoId": "4JHyMzjx-o4",
+        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
+      },
+      {
         "videoId": "twty0G3RHGc",
         "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
       },
@@ -464,59 +492,31 @@
       {
         "videoId": "zihquczEXAY",
         "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
-      },
-      {
-        "videoId": "z2m14KL9KEk",
-        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
-      },
-      {
-        "videoId": "brNa05mRJnM",
-        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
-      },
-      {
-        "videoId": "4mVjytW6HHs",
-        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
-      },
-      {
-        "videoId": "nJi4D35lAtM",
-        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
-      },
-      {
-        "videoId": "OY7OxYSk520",
-        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
-      },
-      {
-        "videoId": "cXwMmTGI3eI",
-        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
-      },
-      {
-        "videoId": "Sd6pFoy4UQc",
-        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
       }
     ],
     "investingSignals": [
       {
-        "videoId": "zihquczEXAY",
+        "videoId": "aILbj3WupEo",
         "text": "Potential portfolio-relevant signal; review before any allocation decision."
       },
       {
-        "videoId": "z2m14KL9KEk",
+        "videoId": "frAorOPHc9k",
         "text": "Potential portfolio-relevant signal; review before any allocation decision."
       },
       {
-        "videoId": "brNa05mRJnM",
+        "videoId": "i2dYqbJi2-g",
         "text": "Potential portfolio-relevant signal; review before any allocation decision."
       },
       {
-        "videoId": "4mVjytW6HHs",
+        "videoId": "T28GAh9k2Wg",
         "text": "Potential portfolio-relevant signal; review before any allocation decision."
       },
       {
-        "videoId": "nJi4D35lAtM",
+        "videoId": "qg1FpKYTYtU",
         "text": "Potential portfolio-relevant signal; review before any allocation decision."
       },
       {
-        "videoId": "Sd6pFoy4UQc",
+        "videoId": "Atc9VPrTp7Q",
         "text": "Potential portfolio-relevant signal; review before any allocation decision."
       }
     ],
@@ -534,15 +534,15 @@
         "text": "Potential workflow or career-relevance signal; review for tools/process changes."
       },
       {
+        "videoId": "I0wufgGa6VI",
+        "text": "Potential workflow or career-relevance signal; review for tools/process changes."
+      },
+      {
         "videoId": "OY7OxYSk520",
         "text": "Potential workflow or career-relevance signal; review for tools/process changes."
       },
       {
         "videoId": "cXwMmTGI3eI",
-        "text": "Potential workflow or career-relevance signal; review for tools/process changes."
-      },
-      {
-        "videoId": "7GZkLqD6qJg",
         "text": "Potential workflow or career-relevance signal; review for tools/process changes."
       }
     ],
@@ -550,50 +550,50 @@
       {
         "id": "ai-tools",
         "label": "AI Tools",
-        "count": 293
+        "count": 291
       },
       {
         "id": "operator",
         "label": "Operator Edge",
-        "count": 286
+        "count": 284
       },
       {
         "id": "macro",
         "label": "Macro",
-        "count": 300
+        "count": 303
       },
       {
         "id": "crypto",
         "label": "Crypto",
-        "count": 497
+        "count": 498
       },
       {
         "id": "investing",
         "label": "Investing",
-        "count": 557
+        "count": 561
       },
       {
         "id": "space",
         "label": "Space",
-        "count": 33
+        "count": 36
       }
     ],
     "coverage": {
       "lookbackDays": 92,
       "scanLimit": 30,
       "activeChannelCount": 16,
-      "processedVideoCount": 769,
-      "recentVideoCount": 64,
+      "processedVideoCount": 771,
+      "recentVideoCount": 66,
       "warnings": [
-        "AI News & Strategy Daily | Nate B Jones: YouTube bot/auth challenge during metadata fetch (1 item; example twty0G3RHGc)",
-        "AI Explained: YouTube bot/auth challenge during metadata fetch (1 item; example 7GZkLqD6qJg)",
-        "Limitless Podcast: YouTube bot/auth challenge during metadata fetch (1 item; example IrGmvFWh3MU)",
-        "Benjamin Cowen: YouTube bot/auth challenge during metadata fetch (3 items; example zihquczEXAY)",
-        "Real Vision: YouTube bot/auth challenge during metadata fetch (1 item; example rMgdhDYjp6s)",
+        "Fireship: YouTube bot/auth challenge during metadata fetch (1 item; example I0wufgGa6VI)",
+        "Benjamin Cowen: YouTube bot/auth challenge during metadata fetch (2 items; example aILbj3WupEo)",
+        "Real Vision: YouTube bot/auth challenge during metadata fetch (1 item; example frAorOPHc9k)",
         "Lyn Alden Media: YouTube bot/auth challenge during metadata fetch (1 item; example jk_HWmmwiAs)",
-        "Coin Bureau: YouTube bot/auth challenge during metadata fetch (2 items; example brNa05mRJnM)",
-        "The DeFi Report: YouTube bot/auth challenge during metadata fetch (2 items; example 4mVjytW6HHs)",
-        "Bankless: YouTube bot/auth challenge during metadata fetch (1 item; example nJi4D35lAtM)"
+        "Coin Bureau: YouTube bot/auth challenge during metadata fetch (1 item; example i2dYqbJi2-g)",
+        "The DeFi Report: YouTube bot/auth challenge during metadata fetch (2 items; example T28GAh9k2Wg)",
+        "Marcus House: YouTube bot/auth challenge during metadata fetch (1 item; example qg1FpKYTYtU)",
+        "Everyday Astronaut/Atc9VPrTp7Q: ERROR: [youtube] Atc9VPrTp7Q: This live event will begin in 2 days.",
+        "Everyday Astronaut/4JHyMzjx-o4: ERROR: [youtube] 4JHyMzjx-o4: This live event will begin in 28 hours."
       ]
     },
     "synthesis": [
@@ -614,6 +614,261 @@
     ]
   },
   "videos": [
+    {
+      "id": "aILbj3WupEo",
+      "title": "Michael Saylor: Closing Keynote - ITC Conference 2026",
+      "url": "https://www.youtube.com/watch?v=aILbj3WupEo",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "publishedDate": "2026-12-19",
+      "durationSeconds": null,
+      "thumbnail": "https://i.ytimg.com/vi/aILbj3WupEo/hqdefault.jpg",
+      "channelId": "benjamin-cowen",
+      "channelName": "Benjamin Cowen",
+      "channelHandle": "@benjaminjcowen",
+      "sourceChannelId": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "topics": [
+        "crypto",
+        "macro",
+        "investing"
+      ],
+      "score": 62,
+      "transcriptStatus": "missing",
+      "summary": {
+        "tldr": "Benjamin Cowen published \"Michael Saylor: Closing Keynote - ITC Conference 2026\".",
+        "alpha": [
+          "Treat this as a source worth reviewing before acting; no model summary was available.",
+          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
+          "Prioritize against your quarterly allocation and AI-operator goals."
+        ],
+        "bullets": [],
+        "actions": [
+          "Open the source video if this maps to an active portfolio, tool, or business decision."
+        ],
+        "risks": [
+          "Heuristic fallback summary; verify against the transcript before taking action."
+        ],
+        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
+        "careerSignal": "Low direct career relevance."
+      }
+    },
+    {
+      "id": "frAorOPHc9k",
+      "title": "Jacob Shapiro: The Biggest Geopolitical Risk of 2027 w/ Mikkel Rosenvold | The Geopolitical Edge",
+      "url": "https://www.youtube.com/watch?v=frAorOPHc9k",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "publishedDate": "2026-12-19",
+      "durationSeconds": null,
+      "thumbnail": "https://i.ytimg.com/vi/frAorOPHc9k/hqdefault.jpg",
+      "channelId": "real-vision",
+      "channelName": "Real Vision",
+      "channelHandle": "@RealVisionFinance",
+      "sourceChannelId": "UCGXWKlq1Oxr3ddEtmKhAkPg",
+      "topics": [
+        "macro",
+        "crypto",
+        "investing"
+      ],
+      "score": 62,
+      "transcriptStatus": "missing",
+      "summary": {
+        "tldr": "Real Vision published \"Jacob Shapiro: The Biggest Geopolitical Risk of 2027 w/ Mikkel Rosenvold | The Geopolitical Edge\".",
+        "alpha": [
+          "Treat this as a source worth reviewing before acting; no model summary was available.",
+          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
+          "Prioritize against your quarterly allocation and AI-operator goals."
+        ],
+        "bullets": [],
+        "actions": [
+          "Open the source video if this maps to an active portfolio, tool, or business decision."
+        ],
+        "risks": [
+          "Heuristic fallback summary; verify against the transcript before taking action."
+        ],
+        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
+        "careerSignal": "Low direct career relevance."
+      }
+    },
+    {
+      "id": "i2dYqbJi2-g",
+      "title": "Wall Street is KILLING Crypto's Biggest Advantage",
+      "url": "https://www.youtube.com/watch?v=i2dYqbJi2-g",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "publishedDate": "2026-12-19",
+      "durationSeconds": null,
+      "thumbnail": "https://i.ytimg.com/vi/i2dYqbJi2-g/hqdefault.jpg",
+      "channelId": "coin-bureau",
+      "channelName": "Coin Bureau",
+      "channelHandle": "@CoinBureau",
+      "sourceChannelId": "UCqK_GSMbpiV8spgD3ZGloSw",
+      "topics": [
+        "crypto",
+        "investing"
+      ],
+      "score": 62,
+      "transcriptStatus": "missing",
+      "summary": {
+        "tldr": "Coin Bureau published \"Wall Street is KILLING Crypto's Biggest Advantage\".",
+        "alpha": [
+          "Treat this as a source worth reviewing before acting; no model summary was available.",
+          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
+          "Prioritize against your quarterly allocation and AI-operator goals."
+        ],
+        "bullets": [],
+        "actions": [
+          "Open the source video if this maps to an active portfolio, tool, or business decision."
+        ],
+        "risks": [
+          "Heuristic fallback summary; verify against the transcript before taking action."
+        ],
+        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
+        "careerSignal": "Low direct career relevance."
+      }
+    },
+    {
+      "id": "T28GAh9k2Wg",
+      "title": "Bitcoin ETFs arrived 14 months after FTX",
+      "url": "https://www.youtube.com/shorts/T28GAh9k2Wg",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "publishedDate": "2026-12-19",
+      "durationSeconds": null,
+      "thumbnail": "https://i.ytimg.com/vi/T28GAh9k2Wg/hqdefault.jpg",
+      "channelId": "the-defi-report",
+      "channelName": "The DeFi Report",
+      "channelHandle": "@thedefireport",
+      "sourceChannelId": "UCGQqZBVIFO8agRSJ1gQCMKw",
+      "topics": [
+        "crypto",
+        "macro",
+        "investing"
+      ],
+      "score": 62,
+      "transcriptStatus": "missing",
+      "summary": {
+        "tldr": "The DeFi Report published \"Bitcoin ETFs arrived 14 months after FTX\".",
+        "alpha": [
+          "Treat this as a source worth reviewing before acting; no model summary was available.",
+          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
+          "Prioritize against your quarterly allocation and AI-operator goals."
+        ],
+        "bullets": [],
+        "actions": [
+          "Open the source video if this maps to an active portfolio, tool, or business decision."
+        ],
+        "risks": [
+          "Heuristic fallback summary; verify against the transcript before taking action."
+        ],
+        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
+        "careerSignal": "Low direct career relevance."
+      }
+    },
+    {
+      "id": "qg1FpKYTYtU",
+      "title": "SpaceX Has Changed the Plan for Starship Flight 16!",
+      "url": "https://www.youtube.com/watch?v=qg1FpKYTYtU",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "publishedDate": "2026-12-19",
+      "durationSeconds": null,
+      "thumbnail": "https://i.ytimg.com/vi/qg1FpKYTYtU/hqdefault.jpg",
+      "channelId": "marcus-house",
+      "channelName": "Marcus House",
+      "channelHandle": "@MarcusHouse",
+      "sourceChannelId": "UCBNHHEoiSF8pcLgqLKVugOw",
+      "topics": [
+        "space",
+        "investing"
+      ],
+      "score": 62,
+      "transcriptStatus": "missing",
+      "summary": {
+        "tldr": "Marcus House published \"SpaceX Has Changed the Plan for Starship Flight 16!\".",
+        "alpha": [
+          "Treat this as a source worth reviewing before acting; no model summary was available.",
+          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
+          "Prioritize against your quarterly allocation and AI-operator goals."
+        ],
+        "bullets": [],
+        "actions": [
+          "Open the source video if this maps to an active portfolio, tool, or business decision."
+        ],
+        "risks": [
+          "Heuristic fallback summary; verify against the transcript before taking action."
+        ],
+        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
+        "careerSignal": "Low direct career relevance."
+      }
+    },
+    {
+      "id": "Atc9VPrTp7Q",
+      "title": "[4K] Watch Starship Flight 16's Starship Catch!!!",
+      "url": "https://www.youtube.com/watch?v=Atc9VPrTp7Q",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "publishedDate": "2026-12-19",
+      "durationSeconds": null,
+      "thumbnail": "https://i.ytimg.com/vi/Atc9VPrTp7Q/hqdefault.jpg",
+      "channelId": "everyday-astronaut",
+      "channelName": "Everyday Astronaut",
+      "channelHandle": "@EverydayAstronaut",
+      "sourceChannelId": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
+      "topics": [
+        "space",
+        "investing"
+      ],
+      "score": 62,
+      "transcriptStatus": "missing",
+      "summary": {
+        "tldr": "Everyday Astronaut published \"[4K] Watch Starship Flight 16's Starship Catch!!!\".",
+        "alpha": [
+          "Treat this as a source worth reviewing before acting; no model summary was available.",
+          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
+          "Prioritize against your quarterly allocation and AI-operator goals."
+        ],
+        "bullets": [],
+        "actions": [
+          "Open the source video if this maps to an active portfolio, tool, or business decision."
+        ],
+        "risks": [
+          "Heuristic fallback summary; verify against the transcript before taking action."
+        ],
+        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
+        "careerSignal": "Low direct career relevance."
+      }
+    },
+    {
+      "id": "4JHyMzjx-o4",
+      "title": "[4K] Watch Starship Flight 16 Launch and Booster Catch(?)",
+      "url": "https://www.youtube.com/watch?v=4JHyMzjx-o4",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "publishedDate": "2026-12-19",
+      "durationSeconds": null,
+      "thumbnail": "https://i.ytimg.com/vi/4JHyMzjx-o4/hqdefault.jpg",
+      "channelId": "everyday-astronaut",
+      "channelName": "Everyday Astronaut",
+      "channelHandle": "@EverydayAstronaut",
+      "sourceChannelId": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
+      "topics": [
+        "space",
+        "investing"
+      ],
+      "score": 62,
+      "transcriptStatus": "missing",
+      "summary": {
+        "tldr": "Everyday Astronaut published \"[4K] Watch Starship Flight 16 Launch and Booster Catch(?)\".",
+        "alpha": [
+          "Treat this as a source worth reviewing before acting; no model summary was available.",
+          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
+          "Prioritize against your quarterly allocation and AI-operator goals."
+        ],
+        "bullets": [],
+        "actions": [
+          "Open the source video if this maps to an active portfolio, tool, or business decision."
+        ],
+        "risks": [
+          "Heuristic fallback summary; verify against the transcript before taking action."
+        ],
+        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
+        "careerSignal": "Low direct career relevance."
+      }
+    },
     {
       "id": "twty0G3RHGc",
       "title": "You Can Show GPT-6.3 Astra What You Want Instead Of Typing It",
@@ -868,6 +1123,116 @@
         ],
         "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
         "careerSignal": "Potential workflow or career-relevance signal; review for tools/process changes."
+      }
+    },
+    {
+      "id": "I0wufgGa6VI",
+      "title": "Computers have 11 years left to learn how to count...",
+      "url": "https://www.youtube.com/watch?v=I0wufgGa6VI",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "durationSeconds": null,
+      "thumbnail": "https://i.ytimg.com/vi/I0wufgGa6VI/hqdefault.jpg",
+      "channelId": "fireship",
+      "channelName": "Fireship",
+      "channelHandle": "@Fireship",
+      "sourceChannelId": "UCsBjURrPoezykLs9EqgamOA",
+      "topics": [
+        "ai-tools",
+        "operator"
+      ],
+      "score": 62,
+      "transcriptStatus": "missing",
+      "summary": {
+        "tldr": "Fireship published \"Computers have 11 years left to learn how to count...\".",
+        "alpha": [
+          "Treat this as a source worth reviewing before acting; no model summary was available.",
+          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
+          "Prioritize against your quarterly allocation and AI-operator goals."
+        ],
+        "bullets": [],
+        "actions": [
+          "Open the source video if this maps to an active portfolio, tool, or business decision."
+        ],
+        "risks": [
+          "Heuristic fallback summary; verify against the transcript before taking action."
+        ],
+        "portfolioSignal": "Low direct portfolio relevance.",
+        "careerSignal": "Potential workflow or career-relevance signal; review for tools/process changes."
+      }
+    },
+    {
+      "id": "5-kLRt4sy80",
+      "title": "Conviction vs. Flexibility: Investing Through Uncertainty - ITC Conference 2026",
+      "url": "https://www.youtube.com/watch?v=5-kLRt4sy80",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "durationSeconds": null,
+      "thumbnail": "https://i.ytimg.com/vi/5-kLRt4sy80/hqdefault.jpg",
+      "channelId": "benjamin-cowen",
+      "channelName": "Benjamin Cowen",
+      "channelHandle": "@benjaminjcowen",
+      "sourceChannelId": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "topics": [
+        "crypto",
+        "macro",
+        "investing"
+      ],
+      "score": 62,
+      "transcriptStatus": "missing",
+      "summary": {
+        "tldr": "Benjamin Cowen published \"Conviction vs. Flexibility: Investing Through Uncertainty - ITC Conference 2026\".",
+        "alpha": [
+          "Treat this as a source worth reviewing before acting; no model summary was available.",
+          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
+          "Prioritize against your quarterly allocation and AI-operator goals."
+        ],
+        "bullets": [],
+        "actions": [
+          "Open the source video if this maps to an active portfolio, tool, or business decision."
+        ],
+        "risks": [
+          "Heuristic fallback summary; verify against the transcript before taking action."
+        ],
+        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
+        "careerSignal": "Low direct career relevance."
+      }
+    },
+    {
+      "id": "b7Zo1qjxdyc",
+      "title": "A Bitcoin first: every wallet size accumulated at once",
+      "url": "https://www.youtube.com/shorts/b7Zo1qjxdyc",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "publishedDate": "2026-12-18",
+      "durationSeconds": null,
+      "thumbnail": "https://i.ytimg.com/vi/b7Zo1qjxdyc/hqdefault.jpg",
+      "channelId": "the-defi-report",
+      "channelName": "The DeFi Report",
+      "channelHandle": "@thedefireport",
+      "sourceChannelId": "UCGQqZBVIFO8agRSJ1gQCMKw",
+      "topics": [
+        "crypto",
+        "macro",
+        "investing"
+      ],
+      "score": 62,
+      "transcriptStatus": "missing",
+      "summary": {
+        "tldr": "The DeFi Report published \"A Bitcoin first: every wallet size accumulated at once\".",
+        "alpha": [
+          "Treat this as a source worth reviewing before acting; no model summary was available.",
+          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
+          "Prioritize against your quarterly allocation and AI-operator goals."
+        ],
+        "bullets": [],
+        "actions": [
+          "Open the source video if this maps to an active portfolio, tool, or business decision."
+        ],
+        "risks": [
+          "Heuristic fallback summary; verify against the transcript before taking action."
+        ],
+        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
+        "careerSignal": "Low direct career relevance."
       }
     },
     {
@@ -28447,309 +28812,19 @@
         "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
         "careerSignal": "Low direct career relevance."
       }
-    },
-    {
-      "id": "YTG0rdHPTDE",
-      "title": "AI Agents Are Starting To Buy. Stripe Is Building How They Pay.",
-      "url": "https://www.youtube.com/watch?v=YTG0rdHPTDE",
-      "publishedAt": "2026-09-17T00:00:00.000Z",
-      "publishedDate": "2026-09-17",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/YTG0rdHPTDE/hqdefault.jpg",
-      "channelId": "nate-b-jones",
-      "channelName": "AI News & Strategy Daily | Nate B Jones",
-      "channelHandle": "@NateBJones",
-      "sourceChannelId": "UC0C-17n9iuUQPylguM1d-lQ",
-      "topics": [
-        "ai-tools",
-        "operator"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "AI News & Strategy Daily | Nate B Jones published \"AI Agents Are Starting To Buy. Stripe Is Building How They Pay.\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Low direct portfolio relevance.",
-        "careerSignal": "Potential workflow or career-relevance signal; review for tools/process changes."
-      }
-    },
-    {
-      "id": "0TzNu627VzY",
-      "title": "What is Omarchy?  #OS #AI #agents",
-      "url": "https://www.youtube.com/shorts/0TzNu627VzY",
-      "publishedAt": "2026-09-17T00:00:00.000Z",
-      "publishedDate": "2026-09-17",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/0TzNu627VzY/hqdefault.jpg",
-      "channelId": "nate-b-jones",
-      "channelName": "AI News & Strategy Daily | Nate B Jones",
-      "channelHandle": "@NateBJones",
-      "sourceChannelId": "UC0C-17n9iuUQPylguM1d-lQ",
-      "topics": [
-        "ai-tools",
-        "operator"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "AI News & Strategy Daily | Nate B Jones published \"What is Omarchy?  #OS #AI #agents\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Low direct portfolio relevance.",
-        "careerSignal": "Potential workflow or career-relevance signal; review for tools/process changes."
-      }
-    },
-    {
-      "id": "V9H2YSprxp4",
-      "title": "Wall Street FINALLY Surrenders To Bitcoin",
-      "url": "https://www.youtube.com/watch?v=V9H2YSprxp4",
-      "publishedAt": "2026-09-17T00:00:00.000Z",
-      "publishedDate": "2026-09-17",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/V9H2YSprxp4/hqdefault.jpg",
-      "channelId": "coin-bureau",
-      "channelName": "Coin Bureau",
-      "channelHandle": "@CoinBureau",
-      "sourceChannelId": "UCqK_GSMbpiV8spgD3ZGloSw",
-      "topics": [
-        "crypto",
-        "investing"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "Coin Bureau published \"Wall Street FINALLY Surrenders To Bitcoin\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
-        "careerSignal": "Low direct career relevance."
-      }
-    },
-    {
-      "id": "LoLYw--s-5w",
-      "title": "Did Google just kickstart the intelligence explosion?",
-      "url": "https://www.youtube.com/watch?v=LoLYw--s-5w",
-      "publishedAt": "2026-09-17T00:00:00.000Z",
-      "publishedDate": "2026-09-17",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/LoLYw--s-5w/hqdefault.jpg",
-      "channelId": "fireship",
-      "channelName": "Fireship",
-      "channelHandle": "@Fireship",
-      "sourceChannelId": "UCsBjURrPoezykLs9EqgamOA",
-      "topics": [
-        "ai-tools",
-        "operator"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "Fireship published \"Did Google just kickstart the intelligence explosion?\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Low direct portfolio relevance.",
-        "careerSignal": "Potential workflow or career-relevance signal; review for tools/process changes."
-      }
-    },
-    {
-      "id": "hDIH_wvzLTU",
-      "title": "When You Have Golden Crosses This Happens",
-      "url": "https://www.youtube.com/shorts/hDIH_wvzLTU",
-      "publishedAt": "2026-09-17T00:00:00.000Z",
-      "publishedDate": "2026-09-17",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/hDIH_wvzLTU/hqdefault.jpg",
-      "channelId": "benjamin-cowen",
-      "channelName": "Benjamin Cowen",
-      "channelHandle": "@benjaminjcowen",
-      "sourceChannelId": "UCRvqjQPSeaWn-uEx-w0XOIg",
-      "topics": [
-        "crypto",
-        "macro",
-        "investing"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "Benjamin Cowen published \"When You Have Golden Crosses This Happens\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
-        "careerSignal": "Low direct career relevance."
-      }
-    },
-    {
-      "id": "nNk5Gk7gV_c",
-      "title": "The US Dollar Is Breaking EVERY Macro Rule!?",
-      "url": "https://www.youtube.com/shorts/nNk5Gk7gV_c",
-      "publishedAt": "2026-09-17T00:00:00.000Z",
-      "publishedDate": "2026-09-17",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/nNk5Gk7gV_c/hqdefault.jpg",
-      "channelId": "real-vision",
-      "channelName": "Real Vision",
-      "channelHandle": "@RealVisionFinance",
-      "sourceChannelId": "UCGXWKlq1Oxr3ddEtmKhAkPg",
-      "topics": [
-        "macro",
-        "crypto",
-        "investing"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "Real Vision published \"The US Dollar Is Breaking EVERY Macro Rule!?\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
-        "careerSignal": "Low direct career relevance."
-      }
-    },
-    {
-      "id": "opUxLFVoUfA",
-      "title": "Is your money actually safe in the bank right now?",
-      "url": "https://www.youtube.com/shorts/opUxLFVoUfA",
-      "publishedAt": "2026-09-17T00:00:00.000Z",
-      "publishedDate": "2026-09-17",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/opUxLFVoUfA/hqdefault.jpg",
-      "channelId": "coin-bureau",
-      "channelName": "Coin Bureau",
-      "channelHandle": "@CoinBureau",
-      "sourceChannelId": "UCqK_GSMbpiV8spgD3ZGloSw",
-      "topics": [
-        "crypto",
-        "investing"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "Coin Bureau published \"Is your money actually safe in the bank right now?\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
-        "careerSignal": "Low direct career relevance."
-      }
-    },
-    {
-      "id": "CkkWM6mKTt8",
-      "title": "Market Update - September 17, 2026",
-      "url": "https://www.youtube.com/shorts/CkkWM6mKTt8",
-      "publishedAt": "2026-09-17T00:00:00.000Z",
-      "publishedDate": "2026-09-17",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/CkkWM6mKTt8/hqdefault.jpg",
-      "channelId": "coin-bureau",
-      "channelName": "Coin Bureau",
-      "channelHandle": "@CoinBureau",
-      "sourceChannelId": "UCqK_GSMbpiV8spgD3ZGloSw",
-      "topics": [
-        "crypto",
-        "investing"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "Coin Bureau published \"Market Update - September 17, 2026\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
-        "careerSignal": "Low direct career relevance."
-      }
     }
   ],
   "coverage": {
     "warnings": [
-      "AI News & Strategy Daily | Nate B Jones: YouTube bot/auth challenge during metadata fetch (1 item; example twty0G3RHGc)",
-      "AI Explained: YouTube bot/auth challenge during metadata fetch (1 item; example 7GZkLqD6qJg)",
-      "Limitless Podcast: YouTube bot/auth challenge during metadata fetch (1 item; example IrGmvFWh3MU)",
-      "Benjamin Cowen: YouTube bot/auth challenge during metadata fetch (3 items; example zihquczEXAY)",
-      "Real Vision: YouTube bot/auth challenge during metadata fetch (1 item; example rMgdhDYjp6s)",
+      "Fireship: YouTube bot/auth challenge during metadata fetch (1 item; example I0wufgGa6VI)",
+      "Benjamin Cowen: YouTube bot/auth challenge during metadata fetch (2 items; example aILbj3WupEo)",
+      "Real Vision: YouTube bot/auth challenge during metadata fetch (1 item; example frAorOPHc9k)",
       "Lyn Alden Media: YouTube bot/auth challenge during metadata fetch (1 item; example jk_HWmmwiAs)",
-      "Coin Bureau: YouTube bot/auth challenge during metadata fetch (2 items; example brNa05mRJnM)",
-      "The DeFi Report: YouTube bot/auth challenge during metadata fetch (2 items; example 4mVjytW6HHs)",
-      "Bankless: YouTube bot/auth challenge during metadata fetch (1 item; example nJi4D35lAtM)"
+      "Coin Bureau: YouTube bot/auth challenge during metadata fetch (1 item; example i2dYqbJi2-g)",
+      "The DeFi Report: YouTube bot/auth challenge during metadata fetch (2 items; example T28GAh9k2Wg)",
+      "Marcus House: YouTube bot/auth challenge during metadata fetch (1 item; example qg1FpKYTYtU)",
+      "Everyday Astronaut/Atc9VPrTp7Q: ERROR: [youtube] Atc9VPrTp7Q: This live event will begin in 2 days.",
+      "Everyday Astronaut/4JHyMzjx-o4: ERROR: [youtube] 4JHyMzjx-o4: This live event will begin in 28 hours."
     ],
     "channels": [
       {
@@ -28867,7 +28942,7 @@
     ]
   },
   "synthesis": {
-    "generatedAt": "2026-12-18T15:48:00.136Z",
+    "generatedAt": "2026-12-19T15:00:57.855Z",
     "executiveBrief": [
       "Agentic workflow skill remains the strongest recurring career signal.",
       "AI infrastructure and energy/memory constraints are the bridge between AI relevance and investment theses.",
@@ -28918,14 +28993,14 @@
           "Promote to action only when it changes a portfolio, workflow, or business decision."
         ],
         "evidence": [
+          "I0wufgGa6VI",
           "J2__mDyrqs8",
           "wzdtbnxg-zY",
           "lVYU6mbZnE4",
           "bUG55deqDXE",
           "76PElJeMJkU",
           "L_AUxnMLvrQ",
-          "1aXBg-qQzgA",
-          "Dm5AhU87eZY"
+          "1aXBg-qQzgA"
         ]
       },
       {
@@ -28945,14 +29020,14 @@
           "Promote to action only when it changes a portfolio, workflow, or business decision."
         ],
         "evidence": [
+          "T28GAh9k2Wg",
           "nJi4D35lAtM",
           "jpWsll2h-Mg",
           "nCB_ANxynBo",
           "h2Aq8jsx0ak",
           "iqhoUm_DZDM",
           "xuZy6ebhHcQ",
-          "cM4_M0Ykzm4",
-          "oJcENOj6a4o"
+          "cM4_M0Ykzm4"
         ]
       },
       {
@@ -28972,14 +29047,14 @@
           "Promote to action only when it changes a portfolio, workflow, or business decision."
         ],
         "evidence": [
+          "T28GAh9k2Wg",
           "z2m14KL9KEk",
           "brNa05mRJnM",
           "4mVjytW6HHs",
           "nJi4D35lAtM",
+          "b7Zo1qjxdyc",
           "-3PlpRFHHnY",
-          "-3C8882pNfM",
-          "DekYzRoXn1I",
-          "3MYkncyNQbk"
+          "-3C8882pNfM"
         ]
       },
       {
@@ -28998,14 +29073,14 @@
           "Promote to action only when it changes a portfolio, workflow, or business decision."
         ],
         "evidence": [
+          "qg1FpKYTYtU",
+          "Atc9VPrTp7Q",
+          "4JHyMzjx-o4",
           "iILU1i9YNYc",
           "2MzOpwO21oo",
           "TsjE6C8BlRw",
           "YAq8v5DldlQ",
-          "P4r6TT2dAuE",
-          "g8VCHeZLb1E",
-          "5b_whR7RcZ4",
-          "BgSbuXmNZhc"
+          "P4r6TT2dAuE"
         ]
       }
     ],
