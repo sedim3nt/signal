@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T16:36:06.562Z",
-  "cutoff": "2026-09-24T00:00:00.000Z",
+  "generatedAt": "2026-12-26T15:42:22.742Z",
+  "cutoff": "2026-09-25T00:00:00.000Z",
   "source": {
     "type": "youtube-transcript-ingest",
     "registry": "data/channels.json",
@@ -394,18 +394,46 @@
     }
   ],
   "daily": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "tldr": [
+      "AI News & Strategy Daily | Nate B Jones published \"Don't build your game with LLMs yet #coding #indiedev\".",
       "Bankless published \"The 6 Biggest Crypto Predictions for 2027\".",
-      "AI News & Strategy Daily | Nate B Jones published \"What happens when millions of AI agents go rogue? #ai #futurology #tech\".",
-      "Limitless Podcast published \"We Just Lived Through The Biggest Year In Human History.\".",
-      "Coin Bureau published \"Michael Saylor’s Bitcoin Strategy Is Breaking Down\"."
+      "Benjamin Cowen published \"IntoTheCryptoVerse.com use code: “HOLIDAY”\".",
+      "Benjamin Cowen published \"Bitcoin: The Ghost of Christmas Past\"."
     ],
     "mostImportant": [
+      {
+        "videoId": "PKDkysJf4Ck",
+        "title": "Don't build your game with LLMs yet #coding #indiedev",
+        "channelName": "AI News & Strategy Daily | Nate B Jones",
+        "score": 62,
+        "reason": "Treat this as a source worth reviewing before acting; no model summary was available."
+      },
       {
         "videoId": "ftfKShZgCIo",
         "title": "The 6 Biggest Crypto Predictions for 2027",
         "channelName": "Bankless",
+        "score": 62,
+        "reason": "Treat this as a source worth reviewing before acting; no model summary was available."
+      },
+      {
+        "videoId": "hek1zzwkNRw",
+        "title": "IntoTheCryptoVerse.com use code: “HOLIDAY”",
+        "channelName": "Benjamin Cowen",
+        "score": 62,
+        "reason": "Treat this as a source worth reviewing before acting; no model summary was available."
+      },
+      {
+        "videoId": "Y9GgouRfpk0",
+        "title": "Bitcoin: The Ghost of Christmas Past",
+        "channelName": "Benjamin Cowen",
+        "score": 62,
+        "reason": "Treat this as a source worth reviewing before acting; no model summary was available."
+      },
+      {
+        "videoId": "hamRvr7Y_Ns",
+        "title": "What happens to your money in 2027?",
+        "channelName": "Coin Bureau",
         "score": 62,
         "reason": "Treat this as a source worth reviewing before acting; no model summary was available."
       },
@@ -422,39 +450,27 @@
         "channelName": "Limitless Podcast",
         "score": 62,
         "reason": "Treat this as a source worth reviewing before acting; no model summary was available."
-      },
-      {
-        "videoId": "ttn2dbQ7arc",
-        "title": "Michael Saylor’s Bitcoin Strategy Is Breaking Down",
-        "channelName": "Coin Bureau",
-        "score": 62,
-        "reason": "Treat this as a source worth reviewing before acting; no model summary was available."
-      },
-      {
-        "videoId": "TcbihpYz6Ls",
-        "title": "Bitcoin is 32% below its 200-week moving average",
-        "channelName": "The DeFi Report",
-        "score": 62,
-        "reason": "Treat this as a source worth reviewing before acting; no model summary was available."
-      },
-      {
-        "videoId": "_PD8aMW03C4",
-        "title": "Are Bitcoin's sellers done? Crypto may have hit peak fear",
-        "channelName": "The DeFi Report",
-        "score": 62,
-        "reason": "Treat this as a source worth reviewing before acting; no model summary was available."
-      },
-      {
-        "videoId": "aZK1UcF2liE",
-        "title": "IntoTheCryptoVerse.com use code: “HOLIDAY”",
-        "channelName": "Benjamin Cowen",
-        "score": 62,
-        "reason": "Treat this as a source worth reviewing before acting; no model summary was available."
       }
     ],
     "watchItems": [
       {
+        "videoId": "PKDkysJf4Ck",
+        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
+      },
+      {
         "videoId": "ftfKShZgCIo",
+        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
+      },
+      {
+        "videoId": "hek1zzwkNRw",
+        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
+      },
+      {
+        "videoId": "Y9GgouRfpk0",
+        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
+      },
+      {
+        "videoId": "hamRvr7Y_Ns",
         "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
       },
       {
@@ -476,27 +492,23 @@
       {
         "videoId": "_PD8aMW03C4",
         "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
-      },
-      {
-        "videoId": "aZK1UcF2liE",
-        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
-      },
-      {
-        "videoId": "nV7tjtX9bRE",
-        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
-      },
-      {
-        "videoId": "POnrO1KKidY",
-        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
-      },
-      {
-        "videoId": "we5kyHc751I",
-        "text": "Open the source video if this maps to an active portfolio, tool, or business decision."
       }
     ],
     "investingSignals": [
       {
         "videoId": "ftfKShZgCIo",
+        "text": "Potential portfolio-relevant signal; review before any allocation decision."
+      },
+      {
+        "videoId": "hek1zzwkNRw",
+        "text": "Potential portfolio-relevant signal; review before any allocation decision."
+      },
+      {
+        "videoId": "Y9GgouRfpk0",
+        "text": "Potential portfolio-relevant signal; review before any allocation decision."
+      },
+      {
+        "videoId": "hamRvr7Y_Ns",
         "text": "Potential portfolio-relevant signal; review before any allocation decision."
       },
       {
@@ -506,21 +518,13 @@
       {
         "videoId": "TcbihpYz6Ls",
         "text": "Potential portfolio-relevant signal; review before any allocation decision."
-      },
-      {
-        "videoId": "_PD8aMW03C4",
-        "text": "Potential portfolio-relevant signal; review before any allocation decision."
-      },
-      {
-        "videoId": "aZK1UcF2liE",
-        "text": "Potential portfolio-relevant signal; review before any allocation decision."
-      },
-      {
-        "videoId": "nV7tjtX9bRE",
-        "text": "Potential portfolio-relevant signal; review before any allocation decision."
       }
     ],
     "careerSignals": [
+      {
+        "videoId": "PKDkysJf4Ck",
+        "text": "Potential workflow or career-relevance signal; review for tools/process changes."
+      },
       {
         "videoId": "ftfKShZgCIo",
         "text": "Potential workflow or career-relevance signal; review for tools/process changes."
@@ -540,37 +544,33 @@
       {
         "videoId": "6CEVQkafDY0",
         "text": "Potential workflow or career-relevance signal; review for tools/process changes."
-      },
-      {
-        "videoId": "QBTjxbHK2Qk",
-        "text": "Potential workflow or career-relevance signal; review for tools/process changes."
       }
     ],
     "topicPulse": [
       {
         "id": "ai-tools",
         "label": "AI Tools",
-        "count": 291
+        "count": 290
       },
       {
         "id": "operator",
         "label": "Operator Edge",
-        "count": 280
+        "count": 278
       },
       {
         "id": "macro",
         "label": "Macro",
-        "count": 307
+        "count": 306
       },
       {
         "id": "crypto",
         "label": "Crypto",
-        "count": 495
+        "count": 489
       },
       {
         "id": "investing",
         "label": "Investing",
-        "count": 561
+        "count": 555
       },
       {
         "id": "space",
@@ -582,34 +582,78 @@
       "lookbackDays": 92,
       "scanLimit": 30,
       "activeChannelCount": 16,
-      "processedVideoCount": 774,
-      "recentVideoCount": 57,
+      "processedVideoCount": 767,
+      "recentVideoCount": 49,
       "warnings": [
+        "AI News & Strategy Daily | Nate B Jones: YouTube bot/auth challenge during metadata fetch (1 item; example PKDkysJf4Ck)",
         "Burke Holland: YouTube bot/auth challenge during metadata fetch (1 item; example Gv5dAkvct2w)",
-        "Benjamin Cowen: YouTube bot/auth challenge during metadata fetch (2 items; example aZK1UcF2liE)",
+        "Benjamin Cowen: YouTube bot/auth challenge during metadata fetch (2 items; example hek1zzwkNRw)",
         "Lyn Alden Media: YouTube bot/auth challenge during metadata fetch (1 item; example jk_HWmmwiAs)",
-        "Coin Bureau: YouTube bot/auth challenge during metadata fetch (1 item; example POnrO1KKidY)",
-        "Bankless: YouTube bot/auth challenge during metadata fetch (1 item; example ftfKShZgCIo)"
+        "Coin Bureau: YouTube bot/auth challenge during metadata fetch (1 item; example hamRvr7Y_Ns)"
       ]
     },
     "synthesis": [
-      "Agentic workflow skill remains the strongest recurring career signal.",
-      "AI infrastructure and energy/memory constraints are the bridge between AI relevance and investment theses.",
-      "Crypto signal is dominated by regulation, institutional rails, stablecoins, security, and Bitcoin cycle risk.",
-      "Space signal is strongest around Starship cadence, Artemis tradeoffs, and private-market access."
+      "Crypto markets indicate a potential bottoming and capitulation phase with multiple sources noting Bitcoin nearing key support levels and sellers drying up, suggesting cautious accumulation timing (videos: 2dQr6DTwdho, BMy3161BXsA, _PD8aMW03C4, No0vAtraNq0).",
+      "Macro backdrop remains uncertain, with hawkish Fed messaging conflicting with market expectations of cuts, heightened geopolitical risks, and inflation concerns; signals highlight the need to balance conviction and flexibility in portfolios (videos: rMgdhDYjp6s, Kp9YYyu4leQ, fqDeDBGpbnA, etmOT6Ga8cQ).",
+      "Solana and Layer 2 Ethereum solutions emerge as possibly undervalued and unrecognized within current crypto market cycles, offering high-conviction thematic opportunities (videos: -Y1q9RgJDus, 2WvyOmQ1zzQ, LLuhxZR7R5o).",
+      "AI narratives dominate operator and career relevance, emphasizing the importance of building augmented skills and leveraging emerging tools rather than chasing every new release; key skills include AI workflow mastery, agent orchestration, and strategic tool adoption (videos: we5kyHc751I, wDkeDFXHNvE, 7mD_ZMv9TZQ).",
+      "AI's potential to disrupt cryptographic primitives and blockchain math is highlighted as both a risk and a catalyst for innovation, making quantum-resistant cryptography and blockchain-AI integration areas to watch (videos: Y75duRIVflM, IGEM3SCdpUI, h2Aq8jsx0ak).",
+      "Space sector updates center on SpaceX Starship progress and infrastructure innovations, with the 'Mechazilla' catch technology and flight scheduling changes suggesting increasing operational maturity beneficial for space-adjacent thematic investing (videos: DpK7YjT7sKg, mqULapneous, qg1FpKYTYtU).",
+      "Regulatory environment hardening on crypto and DeFi with statements on states targeting derivatives platforms, blockchain-based debt issuance, and increased onchain surveillance by governments spotlight compliance and risk management for investments (videos: 8rPor4GfcOg, tTUMI90Ouqs, uYeirKwVgdA).",
+      "The AI career transition imperative stresses non-executive operators need to embrace AI inseparably with workflows, focusing on new business offerings (e.g., AI-powered small business help), agent custodian layers, and learning retention across AI model updates (videos: PZc9_cGi_38, E-4eMhOksto, we5kyHc751I)."
     ],
     "rebalanceWatch": [
-      "The investable layer is increasingly power, memory, chips, data centers, and workflow software, not only model labs.",
-      "Quarterly crypto posture should track regulation, custody, liquidity, and institutional access as much as token narratives.",
-      "The dashboard should separate accumulation evidence from repeated fear/greed narratives before any rebalance.",
-      "Space remains more thesis/watchlist than liquid allocation, but launch cadence and satellite infrastructure deserve monitoring."
+      "Bitcoin, monitoring on-chain capitulation and bottoming signals (2dQr6DTwdho, No0vAtraNq0, BMy3161BXsA)",
+      "Solana and Ethereum Layer 2 tokens for thematic growth exposure (-Y1q9RgJDus, LLuhxZR7R5o)",
+      "Macro and inflation-sensitive assets balanced between hawkish Fed risks and market expectations (rMgdhDYjp6s, etmOT6Ga8cQ)",
+      "Crypto infrastructure linked to regulatory risk and compliance (8rPor4GfcOg, tTUMI90Ouqs)",
+      "Space-related equities or funds gaining from launch and infrastructure advances (DpK7YjT7sKg, mqULapneous)"
     ],
     "careerWatch": [
-      "Freelance advantage shifts toward designing, supervising, and instrumenting agent loops rather than writing isolated prompts.",
-      "The investable layer is increasingly power, memory, chips, data centers, and workflow software, not only model labs."
+      "AI agent orchestration and persistent learning tools (we5kyHc751I, wDkeDFXHNvE)",
+      "Augmented AI workflows and small business automation offerings (PZc9_cGi_38, E-4eMhOksto)",
+      "Quantum-resistant cryptography frameworks applied to blockchain (Y75duRIVflM, IGEM3SCdpUI)",
+      "AI model evaluation skillsets focusing on non-commodity applications (7mD_ZMv9TZQ, we5kyHc751I)",
+      "Awareness of regulatory changes impacting blockchain projects and compliance service niches (8rPor4GfcOg)"
     ]
   },
   "videos": [
+    {
+      "id": "PKDkysJf4Ck",
+      "title": "Don't build your game with LLMs yet #coding #indiedev",
+      "url": "https://www.youtube.com/shorts/PKDkysJf4Ck",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "publishedDate": "2026-12-26",
+      "durationSeconds": null,
+      "thumbnail": "https://i.ytimg.com/vi/PKDkysJf4Ck/hqdefault.jpg",
+      "channelId": "nate-b-jones",
+      "channelName": "AI News & Strategy Daily | Nate B Jones",
+      "channelHandle": "@NateBJones",
+      "sourceChannelId": "UC0C-17n9iuUQPylguM1d-lQ",
+      "topics": [
+        "ai-tools",
+        "operator"
+      ],
+      "score": 62,
+      "transcriptStatus": "missing",
+      "summary": {
+        "tldr": "AI News & Strategy Daily | Nate B Jones published \"Don't build your game with LLMs yet #coding #indiedev\".",
+        "alpha": [
+          "Treat this as a source worth reviewing before acting; no model summary was available.",
+          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
+          "Prioritize against your quarterly allocation and AI-operator goals."
+        ],
+        "bullets": [],
+        "actions": [
+          "Open the source video if this maps to an active portfolio, tool, or business decision."
+        ],
+        "risks": [
+          "Heuristic fallback summary; verify against the transcript before taking action."
+        ],
+        "portfolioSignal": "Low direct portfolio relevance.",
+        "careerSignal": "Potential workflow or career-relevance signal; review for tools/process changes."
+      }
+    },
     {
       "id": "ftfKShZgCIo",
       "title": "The 6 Biggest Crypto Predictions for 2027",
@@ -645,6 +689,116 @@
         ],
         "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
         "careerSignal": "Potential workflow or career-relevance signal; review for tools/process changes."
+      }
+    },
+    {
+      "id": "hek1zzwkNRw",
+      "title": "IntoTheCryptoVerse.com use code: “HOLIDAY”",
+      "url": "https://www.youtube.com/shorts/hek1zzwkNRw",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "publishedDate": "2026-12-25",
+      "durationSeconds": null,
+      "thumbnail": "https://i.ytimg.com/vi/hek1zzwkNRw/hqdefault.jpg",
+      "channelId": "benjamin-cowen",
+      "channelName": "Benjamin Cowen",
+      "channelHandle": "@benjaminjcowen",
+      "sourceChannelId": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "topics": [
+        "crypto",
+        "macro",
+        "investing"
+      ],
+      "score": 62,
+      "transcriptStatus": "missing",
+      "summary": {
+        "tldr": "Benjamin Cowen published \"IntoTheCryptoVerse.com use code: “HOLIDAY”\".",
+        "alpha": [
+          "Treat this as a source worth reviewing before acting; no model summary was available.",
+          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
+          "Prioritize against your quarterly allocation and AI-operator goals."
+        ],
+        "bullets": [],
+        "actions": [
+          "Open the source video if this maps to an active portfolio, tool, or business decision."
+        ],
+        "risks": [
+          "Heuristic fallback summary; verify against the transcript before taking action."
+        ],
+        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
+        "careerSignal": "Low direct career relevance."
+      }
+    },
+    {
+      "id": "Y9GgouRfpk0",
+      "title": "Bitcoin: The Ghost of Christmas Past",
+      "url": "https://www.youtube.com/watch?v=Y9GgouRfpk0",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "publishedDate": "2026-12-25",
+      "durationSeconds": null,
+      "thumbnail": "https://i.ytimg.com/vi/Y9GgouRfpk0/hqdefault.jpg",
+      "channelId": "benjamin-cowen",
+      "channelName": "Benjamin Cowen",
+      "channelHandle": "@benjaminjcowen",
+      "sourceChannelId": "UCRvqjQPSeaWn-uEx-w0XOIg",
+      "topics": [
+        "crypto",
+        "macro",
+        "investing"
+      ],
+      "score": 62,
+      "transcriptStatus": "missing",
+      "summary": {
+        "tldr": "Benjamin Cowen published \"Bitcoin: The Ghost of Christmas Past\".",
+        "alpha": [
+          "Treat this as a source worth reviewing before acting; no model summary was available.",
+          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
+          "Prioritize against your quarterly allocation and AI-operator goals."
+        ],
+        "bullets": [],
+        "actions": [
+          "Open the source video if this maps to an active portfolio, tool, or business decision."
+        ],
+        "risks": [
+          "Heuristic fallback summary; verify against the transcript before taking action."
+        ],
+        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
+        "careerSignal": "Low direct career relevance."
+      }
+    },
+    {
+      "id": "hamRvr7Y_Ns",
+      "title": "What happens to your money in 2027?",
+      "url": "https://www.youtube.com/shorts/hamRvr7Y_Ns",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "publishedDate": "2026-12-25",
+      "durationSeconds": null,
+      "thumbnail": "https://i.ytimg.com/vi/hamRvr7Y_Ns/hqdefault.jpg",
+      "channelId": "coin-bureau",
+      "channelName": "Coin Bureau",
+      "channelHandle": "@CoinBureau",
+      "sourceChannelId": "UCqK_GSMbpiV8spgD3ZGloSw",
+      "topics": [
+        "crypto",
+        "investing"
+      ],
+      "score": 62,
+      "transcriptStatus": "missing",
+      "summary": {
+        "tldr": "Coin Bureau published \"What happens to your money in 2027?\".",
+        "alpha": [
+          "Treat this as a source worth reviewing before acting; no model summary was available.",
+          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
+          "Prioritize against your quarterly allocation and AI-operator goals."
+        ],
+        "bullets": [],
+        "actions": [
+          "Open the source video if this maps to an active portfolio, tool, or business decision."
+        ],
+        "risks": [
+          "Heuristic fallback summary; verify against the transcript before taking action."
+        ],
+        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
+        "careerSignal": "Low direct career relevance."
       }
     },
     {
@@ -28510,415 +28664,15 @@
         "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
         "careerSignal": "Low direct career relevance."
       }
-    },
-    {
-      "id": "ry9J1i3krIY",
-      "title": "When Will AI Make Me Scrambled Eggs? I Went To NVIDIA To Find Out.",
-      "url": "https://www.youtube.com/watch?v=ry9J1i3krIY",
-      "publishedAt": "2026-09-24T00:00:00.000Z",
-      "publishedDate": "2026-09-24",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/ry9J1i3krIY/hqdefault.jpg",
-      "channelId": "nate-b-jones",
-      "channelName": "AI News & Strategy Daily | Nate B Jones",
-      "channelHandle": "@NateBJones",
-      "sourceChannelId": "UC0C-17n9iuUQPylguM1d-lQ",
-      "topics": [
-        "ai-tools",
-        "operator"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "AI News & Strategy Daily | Nate B Jones published \"When Will AI Make Me Scrambled Eggs? I Went To NVIDIA To Find Out.\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Low direct portfolio relevance.",
-        "careerSignal": "Potential workflow or career-relevance signal; review for tools/process changes."
-      }
-    },
-    {
-      "id": "D-4VuOnWGmE",
-      "title": "NFA Live! What is Bitcoin Doing?",
-      "url": "https://www.youtube.com/watch?v=D-4VuOnWGmE",
-      "publishedAt": "2026-09-24T00:00:00.000Z",
-      "publishedDate": "2026-09-24",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/D-4VuOnWGmE/hqdefault.jpg",
-      "channelId": "benjamin-cowen",
-      "channelName": "Benjamin Cowen",
-      "channelHandle": "@benjaminjcowen",
-      "sourceChannelId": "UCRvqjQPSeaWn-uEx-w0XOIg",
-      "topics": [
-        "crypto",
-        "macro",
-        "investing"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "Benjamin Cowen published \"NFA Live! What is Bitcoin Doing?\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
-        "careerSignal": "Low direct career relevance."
-      }
-    },
-    {
-      "id": "orda-VyV2rU",
-      "title": "Bitcoin: The Upside Down",
-      "url": "https://www.youtube.com/watch?v=orda-VyV2rU",
-      "publishedAt": "2026-09-24T00:00:00.000Z",
-      "publishedDate": "2026-09-24",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/orda-VyV2rU/hqdefault.jpg",
-      "channelId": "benjamin-cowen",
-      "channelName": "Benjamin Cowen",
-      "channelHandle": "@benjaminjcowen",
-      "sourceChannelId": "UCRvqjQPSeaWn-uEx-w0XOIg",
-      "topics": [
-        "crypto",
-        "macro",
-        "investing"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "Benjamin Cowen published \"Bitcoin: The Upside Down\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
-        "careerSignal": "Low direct career relevance."
-      }
-    },
-    {
-      "id": "GvkmD60MmHI",
-      "title": "The Semiconductor Trade Is Back!",
-      "url": "https://www.youtube.com/shorts/GvkmD60MmHI",
-      "publishedAt": "2026-09-24T00:00:00.000Z",
-      "publishedDate": "2026-09-24",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/GvkmD60MmHI/hqdefault.jpg",
-      "channelId": "real-vision",
-      "channelName": "Real Vision",
-      "channelHandle": "@RealVisionFinance",
-      "sourceChannelId": "UCGXWKlq1Oxr3ddEtmKhAkPg",
-      "topics": [
-        "macro",
-        "crypto",
-        "investing"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "Real Vision published \"The Semiconductor Trade Is Back!\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
-        "careerSignal": "Low direct career relevance."
-      }
-    },
-    {
-      "id": "0JJyqtFTUOA",
-      "title": "Crypto, stocks and gold. One account.",
-      "url": "https://www.youtube.com/shorts/0JJyqtFTUOA",
-      "publishedAt": "2026-09-24T00:00:00.000Z",
-      "publishedDate": "2026-09-24",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/0JJyqtFTUOA/hqdefault.jpg",
-      "channelId": "coin-bureau",
-      "channelName": "Coin Bureau",
-      "channelHandle": "@CoinBureau",
-      "sourceChannelId": "UCqK_GSMbpiV8spgD3ZGloSw",
-      "topics": [
-        "crypto",
-        "investing"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "Coin Bureau published \"Crypto, stocks and gold. One account.\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
-        "careerSignal": "Low direct career relevance."
-      }
-    },
-    {
-      "id": "R9momwXV9w4",
-      "title": "Opus 5.5: How Close Are We to Automated AI Research?",
-      "url": "https://www.youtube.com/watch?v=R9momwXV9w4",
-      "publishedAt": "2026-09-24T00:00:00.000Z",
-      "publishedDate": "2026-09-24",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/R9momwXV9w4/hqdefault.jpg",
-      "channelId": "ai-explained",
-      "channelName": "AI Explained",
-      "channelHandle": "@aiexplained-official",
-      "sourceChannelId": "UCNJ1Ymd5yFuUPtn21xtRbbw",
-      "topics": [
-        "ai-tools",
-        "operator"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "AI Explained published \"Opus 5.5: How Close Are We to Automated AI Research?\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Low direct portfolio relevance.",
-        "careerSignal": "Potential workflow or career-relevance signal; review for tools/process changes."
-      }
-    },
-    {
-      "id": "IGtGtOXEpjk",
-      "title": "Solana Is Losing Market Share",
-      "url": "https://www.youtube.com/shorts/IGtGtOXEpjk",
-      "publishedAt": "2026-09-24T00:00:00.000Z",
-      "publishedDate": "2026-09-24",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/IGtGtOXEpjk/hqdefault.jpg",
-      "channelId": "coin-bureau",
-      "channelName": "Coin Bureau",
-      "channelHandle": "@CoinBureau",
-      "sourceChannelId": "UCqK_GSMbpiV8spgD3ZGloSw",
-      "topics": [
-        "crypto",
-        "investing"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "Coin Bureau published \"Solana Is Losing Market Share\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
-        "careerSignal": "Low direct career relevance."
-      }
-    },
-    {
-      "id": "6oQQM6t7A9I",
-      "title": "MARKET UPDATE - SEPTEMBER 24, 2026",
-      "url": "https://www.youtube.com/shorts/6oQQM6t7A9I",
-      "publishedAt": "2026-09-24T00:00:00.000Z",
-      "publishedDate": "2026-09-24",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/6oQQM6t7A9I/hqdefault.jpg",
-      "channelId": "coin-bureau",
-      "channelName": "Coin Bureau",
-      "channelHandle": "@CoinBureau",
-      "sourceChannelId": "UCqK_GSMbpiV8spgD3ZGloSw",
-      "topics": [
-        "crypto",
-        "investing"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "Coin Bureau published \"MARKET UPDATE - SEPTEMBER 24, 2026\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
-        "careerSignal": "Low direct career relevance."
-      }
-    },
-    {
-      "id": "1aHZfiyjaV8",
-      "title": "WHY TRADERS ARE USING BITGET?",
-      "url": "https://www.youtube.com/shorts/1aHZfiyjaV8",
-      "publishedAt": "2026-09-24T00:00:00.000Z",
-      "publishedDate": "2026-09-24",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/1aHZfiyjaV8/hqdefault.jpg",
-      "channelId": "coin-bureau",
-      "channelName": "Coin Bureau",
-      "channelHandle": "@CoinBureau",
-      "sourceChannelId": "UCqK_GSMbpiV8spgD3ZGloSw",
-      "topics": [
-        "crypto",
-        "investing"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "Coin Bureau published \"WHY TRADERS ARE USING BITGET?\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
-        "careerSignal": "Low direct career relevance."
-      }
-    },
-    {
-      "id": "JMlaQqhGR3A",
-      "title": "Trump, Saylor, And Bitcoin’s ENDGAME",
-      "url": "https://www.youtube.com/watch?v=JMlaQqhGR3A",
-      "publishedAt": "2026-09-24T00:00:00.000Z",
-      "publishedDate": "2026-09-24",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/JMlaQqhGR3A/hqdefault.jpg",
-      "channelId": "coin-bureau",
-      "channelName": "Coin Bureau",
-      "channelHandle": "@CoinBureau",
-      "sourceChannelId": "UCqK_GSMbpiV8spgD3ZGloSw",
-      "topics": [
-        "crypto",
-        "investing"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "Coin Bureau published \"Trump, Saylor, And Bitcoin’s ENDGAME\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
-        "careerSignal": "Low direct career relevance."
-      }
-    },
-    {
-      "id": "I3lUhKAbNpY",
-      "title": "Why 98% of Meme Coins Die in Days",
-      "url": "https://www.youtube.com/shorts/I3lUhKAbNpY",
-      "publishedAt": "2026-09-24T00:00:00.000Z",
-      "publishedDate": "2026-09-24",
-      "durationSeconds": null,
-      "thumbnail": "https://i.ytimg.com/vi/I3lUhKAbNpY/hqdefault.jpg",
-      "channelId": "bankless",
-      "channelName": "Bankless",
-      "channelHandle": "@Bankless",
-      "sourceChannelId": "UCAl9Ld79qaZxp9JzEOwd3aA",
-      "topics": [
-        "crypto",
-        "investing",
-        "operator"
-      ],
-      "score": 62,
-      "transcriptStatus": "missing",
-      "summary": {
-        "tldr": "Bankless published \"Why 98% of Meme Coins Die in Days\".",
-        "alpha": [
-          "Treat this as a source worth reviewing before acting; no model summary was available.",
-          "Use the title, channel thesis, and transcript preview as the minimum viable signal.",
-          "Prioritize against your quarterly allocation and AI-operator goals."
-        ],
-        "bullets": [],
-        "actions": [
-          "Open the source video if this maps to an active portfolio, tool, or business decision."
-        ],
-        "risks": [
-          "Heuristic fallback summary; verify against the transcript before taking action."
-        ],
-        "portfolioSignal": "Potential portfolio-relevant signal; review before any allocation decision.",
-        "careerSignal": "Potential workflow or career-relevance signal; review for tools/process changes."
-      }
     }
   ],
   "coverage": {
     "warnings": [
+      "AI News & Strategy Daily | Nate B Jones: YouTube bot/auth challenge during metadata fetch (1 item; example PKDkysJf4Ck)",
       "Burke Holland: YouTube bot/auth challenge during metadata fetch (1 item; example Gv5dAkvct2w)",
-      "Benjamin Cowen: YouTube bot/auth challenge during metadata fetch (2 items; example aZK1UcF2liE)",
+      "Benjamin Cowen: YouTube bot/auth challenge during metadata fetch (2 items; example hek1zzwkNRw)",
       "Lyn Alden Media: YouTube bot/auth challenge during metadata fetch (1 item; example jk_HWmmwiAs)",
-      "Coin Bureau: YouTube bot/auth challenge during metadata fetch (1 item; example POnrO1KKidY)",
-      "Bankless: YouTube bot/auth challenge during metadata fetch (1 item; example ftfKShZgCIo)"
+      "Coin Bureau: YouTube bot/auth challenge during metadata fetch (1 item; example hamRvr7Y_Ns)"
     ],
     "channels": [
       {
@@ -28938,8 +28692,8 @@
       {
         "id": "ai-explained",
         "found": 15,
-        "accepted": 8,
-        "reachedOlder": false,
+        "accepted": 7,
+        "reachedOlder": true,
         "discovery": "rss"
       },
       {
@@ -29036,158 +28790,193 @@
     ]
   },
   "synthesis": {
-    "generatedAt": "2026-12-25T16:37:35.305Z",
+    "generatedAt": "2026-12-26T15:43:51.176Z",
     "executiveBrief": [
-      "Agentic workflow skill remains the strongest recurring career signal.",
-      "AI infrastructure and energy/memory constraints are the bridge between AI relevance and investment theses.",
-      "Crypto signal is dominated by regulation, institutional rails, stablecoins, security, and Bitcoin cycle risk.",
-      "Space signal is strongest around Starship cadence, Artemis tradeoffs, and private-market access."
+      "Crypto markets indicate a potential bottoming and capitulation phase with multiple sources noting Bitcoin nearing key support levels and sellers drying up, suggesting cautious accumulation timing (videos: 2dQr6DTwdho, BMy3161BXsA, _PD8aMW03C4, No0vAtraNq0).",
+      "Macro backdrop remains uncertain, with hawkish Fed messaging conflicting with market expectations of cuts, heightened geopolitical risks, and inflation concerns; signals highlight the need to balance conviction and flexibility in portfolios (videos: rMgdhDYjp6s, Kp9YYyu4leQ, fqDeDBGpbnA, etmOT6Ga8cQ).",
+      "Solana and Layer 2 Ethereum solutions emerge as possibly undervalued and unrecognized within current crypto market cycles, offering high-conviction thematic opportunities (videos: -Y1q9RgJDus, 2WvyOmQ1zzQ, LLuhxZR7R5o).",
+      "AI narratives dominate operator and career relevance, emphasizing the importance of building augmented skills and leveraging emerging tools rather than chasing every new release; key skills include AI workflow mastery, agent orchestration, and strategic tool adoption (videos: we5kyHc751I, wDkeDFXHNvE, 7mD_ZMv9TZQ).",
+      "AI's potential to disrupt cryptographic primitives and blockchain math is highlighted as both a risk and a catalyst for innovation, making quantum-resistant cryptography and blockchain-AI integration areas to watch (videos: Y75duRIVflM, IGEM3SCdpUI, h2Aq8jsx0ak).",
+      "Space sector updates center on SpaceX Starship progress and infrastructure innovations, with the 'Mechazilla' catch technology and flight scheduling changes suggesting increasing operational maturity beneficial for space-adjacent thematic investing (videos: DpK7YjT7sKg, mqULapneous, qg1FpKYTYtU).",
+      "Regulatory environment hardening on crypto and DeFi with statements on states targeting derivatives platforms, blockchain-based debt issuance, and increased onchain surveillance by governments spotlight compliance and risk management for investments (videos: 8rPor4GfcOg, tTUMI90Ouqs, uYeirKwVgdA).",
+      "The AI career transition imperative stresses non-executive operators need to embrace AI inseparably with workflows, focusing on new business offerings (e.g., AI-powered small business help), agent custodian layers, and learning retention across AI model updates (videos: PZc9_cGi_38, E-4eMhOksto, we5kyHc751I)."
     ],
     "narratives": [
       {
-        "id": "ai-agent-operating-stack",
-        "title": "Agentic work is moving from prompts to managed operating systems",
-        "summary": "Freelance advantage shifts toward designing, supervising, and instrumenting agent loops rather than writing isolated prompts.",
+        "id": "crypto-capitulation-and-bottoming",
+        "title": "Crypto Capitulation and Bottoming Signals",
+        "summary": "Multiple analyses suggest Bitcoin is undergoing classic capitulation phases with volume crescendos, realized price tests, and seller exhaustion, indicating possible early signs of a market bottom.",
+        "topics": [
+          "crypto",
+          "macro",
+          "investing"
+        ],
+        "strength": 75,
+        "momentum": "active",
+        "whyItMatters": "Investors should cautiously evaluate accumulation strategies before the next bull market, balancing risk with timing to reduce drawdowns.",
+        "watchNext": [
+          "Monitor Bitcoin on-chain indicators for confirmation of price stabilizing.",
+          "Watch volume and wallet size accumulation patterns closely.",
+          "Track macro signals for any Fed pivot or geopolitical shocks impacting crypto sentiment."
+        ],
+        "evidence": [
+          "2dQr6DTwdho",
+          "BMy3161BXsA",
+          "_PD8aMW03C4",
+          "No0vAtraNq0",
+          "7Y5evXvChrM"
+        ]
+      },
+      {
+        "id": "macro-uncertainty-and-market-flexibility",
+        "title": "Macro Uncertainty Demands Portfolio Flexibility",
+        "summary": "Disparate signals from Fed policy, inflation data, and geopolitical risks underscore a complex macroeconomic environment requiring portfolio nimbleness and layered risk management.",
+        "topics": [
+          "macro",
+          "crypto",
+          "investing"
+        ],
+        "strength": 70,
+        "momentum": "active",
+        "whyItMatters": "Portfolio managers should prioritize flexible positioning and avoid overconcentration while preparing for policy surprises.",
+        "watchNext": [
+          "Track Federal Reserve messaging vs market rate expectations.",
+          "Follow geopolitical developments, especially those flagged by experts like Jacob Shapiro.",
+          "Observe inflation data revisions and real yields for risk appetite cues."
+        ],
+        "evidence": [
+          "rMgdhDYjp6s",
+          "Kp9YYyu4leQ",
+          "etmOT6Ga8cQ"
+        ]
+      },
+      {
+        "id": "solana-and-layer2-opportunity",
+        "title": "Solana and Ethereum Layer 2s as Undervalued Crypto Themes",
+        "summary": "Several industry insights point to Solana and Ethereum Layer 2 developments as undervalued assets within crypto due to fundamental advancements and market underappreciation.",
+        "topics": [
+          "crypto",
+          "investing"
+        ],
+        "strength": 65,
+        "momentum": "emerging",
+        "whyItMatters": "Investors looking for thematic upside in crypto may consider selective exposure to Solana and Layer 2 tokens amid market cycles.",
+        "watchNext": [
+          "Follow scaling roadmap events and key releases on Solana and Ethereum Layer 2s.",
+          "Monitor trading volumes and accumulation metrics for these assets.",
+          "Watch regulatory developments impacting Layer 2 adoption."
+        ],
+        "evidence": [
+          "-Y1q9RgJDus",
+          "2WvyOmQ1zzQ",
+          "LLuhxZR7R5o"
+        ]
+      },
+      {
+        "id": "ai-operator-skills-and-tools",
+        "title": "AI Operator Skills and Tools for Career Resilience",
+        "summary": "AI developments emphasize career survival through building skills in AI tool orchestration, agent management, and adopting strategies that extend beyond basic model use.",
         "topics": [
           "ai-tools",
           "operator"
         ],
-        "strength": 62,
-        "momentum": "active",
-        "whyItMatters": "Freelance advantage shifts toward designing, supervising, and instrumenting agent loops rather than writing isolated prompts.",
+        "strength": 80,
+        "momentum": "crowded",
+        "whyItMatters": "Solo freelancers and operators should focus on augmenting workflows with AI, developing agent ecosystems, and avoiding commoditized work as AI capabilities mature.",
         "watchNext": [
-          "Look for the same claim repeated by at least two independent source types.",
-          "Promote to action only when it changes a portfolio, workflow, or business decision."
+          "Evaluate agent orchestration tools and platforms.",
+          "Track AI model improvements that allow persistent learning across upgrades.",
+          "Explore new AI-assisted business models centered on small business automation and bespoke AI services."
         ],
         "evidence": [
+          "we5kyHc751I",
           "wDkeDFXHNvE",
-          "70YpX7Tc2Hk",
-          "yRsUZweHg8c",
-          "Kp9YYyu4leQ",
-          "E-4eMhOksto",
-          "qZ2tkItN5Us",
-          "PuHDu3Kn8sQ",
-          "v5I0nOoqAV4"
+          "PZc9_cGi_38",
+          "E-4eMhOksto"
         ]
       },
       {
-        "id": "ai-infrastructure-capex",
-        "title": "AI infrastructure remains the bridge between career signal and portfolio signal",
-        "summary": "The investable layer is increasingly power, memory, chips, data centers, and workflow software, not only model labs.",
-        "topics": [
-          "ai-tools",
-          "investing",
-          "macro"
-        ],
-        "strength": 62,
-        "momentum": "active",
-        "whyItMatters": "The investable layer is increasingly power, memory, chips, data centers, and workflow software, not only model labs.",
-        "watchNext": [
-          "Look for the same claim repeated by at least two independent source types.",
-          "Promote to action only when it changes a portfolio, workflow, or business decision."
-        ],
-        "evidence": [
-          "I0wufgGa6VI",
-          "J2__mDyrqs8",
-          "wzdtbnxg-zY",
-          "lVYU6mbZnE4",
-          "bUG55deqDXE",
-          "76PElJeMJkU",
-          "L_AUxnMLvrQ",
-          "1aXBg-qQzgA"
-        ]
-      },
-      {
-        "id": "crypto-market-structure",
-        "title": "Crypto is being absorbed by market structure, regulation, and TradFi rails",
-        "summary": "Quarterly crypto posture should track regulation, custody, liquidity, and institutional access as much as token narratives.",
+        "id": "ai-threats-and-opportunities-in-crypto-security",
+        "title": "AI Risks and Innovations in Cryptography and Blockchain",
+        "summary": "AI's advancement poses both threats to current blockchain cryptography integrity and opportunities to accelerate blockchain evolution towards quantum resistance and AI-enabled consensus.",
         "topics": [
           "crypto",
-          "macro",
+          "ai-tools",
           "investing"
         ],
-        "strength": 62,
-        "momentum": "active",
-        "whyItMatters": "Quarterly crypto posture should track regulation, custody, liquidity, and institutional access as much as token narratives.",
+        "strength": 70,
+        "momentum": "watching",
+        "whyItMatters": "Investors and operators should monitor cryptography and post-quantum readiness of blockchain protocols to manage systemic risk and identify tech leadership.",
         "watchNext": [
-          "Look for the same claim repeated by at least two independent source types.",
-          "Promote to action only when it changes a portfolio, workflow, or business decision."
+          "Developments in quantum-resistant cryptographic standards for blockchain.",
+          "AI breakthroughs related to cryptographic attacks or defenses.",
+          "Blockchain integration announcements involving AI components."
         ],
         "evidence": [
-          "ftfKShZgCIo",
-          "POnrO1KKidY",
-          "-b3RHD7RGl0",
-          "T28GAh9k2Wg",
-          "nJi4D35lAtM",
-          "jpWsll2h-Mg",
-          "nCB_ANxynBo",
+          "Y75duRIVflM",
+          "IGEM3SCdpUI",
+          "h2Aq8jsx0ak",
           "h2Aq8jsx0ak"
         ]
       },
       {
-        "id": "bitcoin-cycle-risk",
-        "title": "Bitcoin risk signals are clustered around bear-market bands and liquidity regime",
-        "summary": "The dashboard should separate accumulation evidence from repeated fear/greed narratives before any rebalance.",
-        "topics": [
-          "crypto",
-          "macro",
-          "investing"
-        ],
-        "strength": 62,
-        "momentum": "active",
-        "whyItMatters": "The dashboard should separate accumulation evidence from repeated fear/greed narratives before any rebalance.",
-        "watchNext": [
-          "Look for the same claim repeated by at least two independent source types.",
-          "Promote to action only when it changes a portfolio, workflow, or business decision."
-        ],
-        "evidence": [
-          "ttn2dbQ7arc",
-          "TcbihpYz6Ls",
-          "_PD8aMW03C4",
-          "nV7tjtX9bRE",
-          "9wn3TkyqitI",
-          "bs4RA1eVZ70",
-          "BMy3161BXsA",
-          "zNBlcdc7Zxc"
-        ]
-      },
-      {
-        "id": "space-commercialization",
-        "title": "Space signal is converging around Starship cadence and private-market access",
-        "summary": "Space remains more thesis/watchlist than liquid allocation, but launch cadence and satellite infrastructure deserve monitoring.",
+        "id": "space-infrastructure-progress",
+        "title": "Progress in Space Infrastructure Bolsters Space-Adjacent Investment",
+        "summary": "Recent SpaceX Starship flight and Mechazilla robotic catch advancements showcase increasing operational sophistication in reusable launch systems.",
         "topics": [
           "space",
           "investing"
         ],
-        "strength": 62,
+        "strength": 60,
         "momentum": "active",
-        "whyItMatters": "Space remains more thesis/watchlist than liquid allocation, but launch cadence and satellite infrastructure deserve monitoring.",
+        "whyItMatters": "Space industry growth and cost reductions create investment opportunities in infrastructure and space tech sectors.",
         "watchNext": [
-          "Look for the same claim repeated by at least two independent source types.",
-          "Promote to action only when it changes a portfolio, workflow, or business decision."
+          "Upcoming Starship flight schedules and success/failure rates.",
+          "SpaceX technology demonstrations related to launch and catch systems.",
+          "Policy and funding developments affecting space infrastructure."
         ],
         "evidence": [
-          "mqULapneous",
           "DpK7YjT7sKg",
-          "fMIxeBzASrA",
-          "di0BOeoQ3dY",
-          "qg1FpKYTYtU",
-          "Atc9VPrTp7Q",
-          "4JHyMzjx-o4",
-          "iILU1i9YNYc"
+          "mqULapneous",
+          "qg1FpKYTYtU"
+        ]
+      },
+      {
+        "id": "crypto-regulatory-tightening",
+        "title": "Increasing Regulatory Scrutiny on Crypto and DeFi Platforms",
+        "summary": "States and governments are advancing regulatory actions targeting derivatives and DeFi protocols, increasing compliance demands for crypto projects and investors.",
+        "topics": [
+          "crypto",
+          "investing"
+        ],
+        "strength": 65,
+        "momentum": "active",
+        "whyItMatters": "Investors must factor regulatory risk in portfolio allocation and monitor compliance developments to avoid unexpected liabilities.",
+        "watchNext": [
+          "Regulatory announcements targeting derivatives platforms like Kalshi or Polymarket.",
+          "Legal status developments for blockchain-based debt and onchain surveillance policies.",
+          "Crypto market responses to new compliance requirements."
+        ],
+        "evidence": [
+          "8rPor4GfcOg",
+          "tTUMI90Ouqs",
+          "uYeirKwVgdA"
         ]
       }
     ],
     "rebalanceWatch": [
-      "The investable layer is increasingly power, memory, chips, data centers, and workflow software, not only model labs.",
-      "Quarterly crypto posture should track regulation, custody, liquidity, and institutional access as much as token narratives.",
-      "The dashboard should separate accumulation evidence from repeated fear/greed narratives before any rebalance.",
-      "Space remains more thesis/watchlist than liquid allocation, but launch cadence and satellite infrastructure deserve monitoring."
+      "Bitcoin, monitoring on-chain capitulation and bottoming signals (2dQr6DTwdho, No0vAtraNq0, BMy3161BXsA)",
+      "Solana and Ethereum Layer 2 tokens for thematic growth exposure (-Y1q9RgJDus, LLuhxZR7R5o)",
+      "Macro and inflation-sensitive assets balanced between hawkish Fed risks and market expectations (rMgdhDYjp6s, etmOT6Ga8cQ)",
+      "Crypto infrastructure linked to regulatory risk and compliance (8rPor4GfcOg, tTUMI90Ouqs)",
+      "Space-related equities or funds gaining from launch and infrastructure advances (DpK7YjT7sKg, mqULapneous)"
     ],
     "careerWatch": [
-      "Freelance advantage shifts toward designing, supervising, and instrumenting agent loops rather than writing isolated prompts.",
-      "The investable layer is increasingly power, memory, chips, data centers, and workflow software, not only model labs."
-    ],
-    "fallbackReason": "Bad escaped character in JSON at position 1764 (line 7 column 250)"
+      "AI agent orchestration and persistent learning tools (we5kyHc751I, wDkeDFXHNvE)",
+      "Augmented AI workflows and small business automation offerings (PZc9_cGi_38, E-4eMhOksto)",
+      "Quantum-resistant cryptography frameworks applied to blockchain (Y75duRIVflM, IGEM3SCdpUI)",
+      "AI model evaluation skillsets focusing on non-commodity applications (7mD_ZMv9TZQ, we5kyHc751I)",
+      "Awareness of regulatory changes impacting blockchain projects and compliance service niches (8rPor4GfcOg)"
+    ]
   }
 }
